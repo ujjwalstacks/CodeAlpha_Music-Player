@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="player">
+
+        <img id="cover" src="images/cover1.jpg" alt="Album Cover">
+
+        <h2 id="title">Song Title</h2>
+
+        <p id="artist">Artist Name</p>
+
+        <div class="time">
+            <span id="current">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+
+        <input
+            type="range"
+            id="progress"
+            min="0"
+            max="100"
+            value="0">
+
+        <div class="controls">
+
+            <button id="prev">
+                <i class="fa-solid fa-backward-step"></i>
+            </button>
+
+            <button id="play">
+                <i class="fa-solid fa-play"></i>
+            </button>
+
+            <button id="next">
+                <i class="fa-solid fa-forward-step"></i>
+            </button>
+
+        </div>
+
+        <div class="volume">
+
+            <i class="fa-solid fa-volume-low"></i>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="1">
+
+            <i class="fa-solid fa-volume-high"></i>
+
+        </div>
+
+    </div>
+
+    <div class="playlist">
+
+        <h3>Playlist</h3>
+
+        <div class="upload-box">
+    <label for="uploadMusic">
+        <i class="fa-solid fa-upload"></i> Upload Music
+    </label>
+
+    <input
+        type="file"
+        id="uploadMusic"
+        accept="audio/*"
+        multiple
+        hidden>
+</div>
+
+        <ul id="songList">
+
+        </ul>
+
+    </div>
+
+</div>
+
+<audio id="audio"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

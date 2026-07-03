@@ -1,0 +1,162 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#141E30,#243B55);
+}
+
+.container{
+width:900px;
+display:flex;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,.4);
+}
+
+.player{
+flex:2;
+padding:30px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+#cover{
+width:240px;
+height:240px;
+border-radius:20px;
+object-fit:cover;
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+#title{
+color:#fff;
+margin:20px 0 5px;
+}
+
+#artist{
+color:#ccc;
+margin-bottom:20px;
+}
+
+.time{
+width:100%;
+display:flex;
+justify-content:space-between;
+color:#ddd;
+font-size:14px;
+}
+
+#progress{
+width:100%;
+margin:10px 0 25px;
+accent-color:#8b5cf6;
+}
+
+.controls{
+display:flex;
+gap:20px;
+}
+
+.controls button{
+width:60px;
+height:60px;
+border:none;
+border-radius:50%;
+background:#8b5cf6;
+color:#fff;
+font-size:20px;
+cursor:pointer;
+}
+
+#play{
+width:75px;
+height:75px;
+font-size:26px;
+}
+
+.controls button:hover{
+background:#a855f7;
+}
+
+.volume{
+width:100%;
+display:flex;
+align-items:center;
+gap:10px;
+margin-top:30px;
+color:#fff;
+}
+
+#volume{
+flex:1;
+accent-color:#8b5cf6;
+}
+
+.playlist{
+flex:1;
+padding:20px;
+background:rgba(255,255,255,.05);
+}
+
+.playlist h3{
+color:#fff;
+margin-bottom:15px;
+}
+
+#songList{
+list-style:none;
+}
+
+#songList li{
+display:flex;
+align-items:center;
+gap:10px;
+padding:10px;
+margin-bottom:10px;
+color:#fff;
+border-radius:10px;
+cursor:pointer;
+}
+
+#songList li:hover,
+#songList li.active{
+background:#8b5cf6;
+}
+
+#songList img{
+width:45px;
+height:45px;
+border-radius:8px;
+object-fit:cover;
+}
+
+.upload-box{
+    margin-bottom:18px;
+}
+
+.upload-box label{
+    display:block;
+    text-align:center;
+    padding:10px;
+    background:#8b5cf6;
+    color:#fff;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:500;
+    transition:.3s;
+}
+
+.upload-box label:hover{
+    background:#7c3aed;
+}
